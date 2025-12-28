@@ -1,0 +1,123 @@
+/* style.css */
+body {
+    background-color: #0d0d0d;
+    color: #d1d1d1;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2b0000;
+    border-bottom: 3px solid #ff0000;
+    padding: 20px 50px;
+    text-align: center;
+}
+
+.wiki-logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff0000;
+    text-decoration: none;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.wrapper {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+nav {
+    width: 200px;
+    padding-right: 20px;
+}
+
+nav h3 {
+    font-size: 14px;
+    color: #ff0000;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li { margin-bottom: 10px; }
+
+nav ul li a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav ul li a:hover { color: #ff0000; }
+
+main {
+    flex: 1;
+    background: #161616;
+    padding: 30px;
+    border: 1px solid #333;
+    border-radius: 4px;
+    min-height: 600px;
+}
+
+h1 {
+    font-size: 32px;
+    color: #ff0000;
+    border-bottom: 2px solid #ff0000;
+    margin-top: 0;
+    padding-bottom: 10px;
+}
+
+.infobox {
+    float: right;
+    width: 300px;
+    background-color: #222;
+    border: 2px solid #ff0000;
+    padding: 5px;
+    margin-left: 20px;
+    font-size: 13px;
+}
+
+.infobox-title {
+    background-color: #ff0000;
+    color: black;
+    text-align: center;
+    font-weight: bold;
+    padding: 8px;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.infobox img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 1px solid #444;
+}
+
+.infobox-data {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.infobox-data th {
+    text-align: left;
+    padding: 8px;
+    background: #2a2a2a;
+    color: #ff0000;
+    border-bottom: 1px solid #333;
+}
+
+.infobox-data td {
+    padding: 8px;
+    border-bottom: 1px solid #333;
+}
+
+b { color: #ff0000; }
